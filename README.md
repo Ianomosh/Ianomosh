@@ -64,24 +64,6 @@ I'm particularly interested in understanding how networks work from the ground u
 
 ---
 
-##  Cybersecurity
-
-My cybersecurity interests include:
-
--  Red Teaming
--  Reconnaissance
--  Enumeration
--  Web Security
--  Linux Security
--  Privilege Escalation
--  Security Testing
--  Defensive Security
--  Security Automation
-
-My long-term goal is to become a technically strong **Red Team Engineer** with solid networking, Linux, programming, and security foundations.
-
----
-
 ##  Platforms & Labs
 
 I'm using hands-on platforms and laboratory environments to develop practical skills.
