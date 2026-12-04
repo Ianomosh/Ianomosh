@@ -92,7 +92,6 @@ I'm using hands-on platforms and laboratory environments to develop practical sk
 - Wireshark
 - Nmap
 - Burp Suite
-- Kali Linux
 
 <hr>
 
