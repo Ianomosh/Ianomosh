@@ -97,7 +97,7 @@ I'm using hands-on platforms and laboratory environments to develop practical sk
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Keep+Learning;Keep+Building;Keep+Hacking;Keep+Growing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Keep+Learning;Keep+Building;Keep+Coding;Keep+Growing" />
 
 <br><br>
 
